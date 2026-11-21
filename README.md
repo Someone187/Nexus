@@ -30,6 +30,7 @@ You will be asked whether your data should be deleted as well.
 
 ## Changes
 
+- **0.12.7:** Folders for champion profiles, delete and deactivate buttons, new “Restart Client” button, one switch for the dragon and Baron timers, fixed spell fields in the small timer overlay, and no more browser right-click menu.
 - **0.12.6:** Profile page replaces the Dashboard, large match view and profiles of other players, dragon and Baron timers always visible, more accurate CS overlay, less stutter when clicking a spell timer, and ranks of other players are collected for the rank history.
 - **0.12.5:** Language, interface size, startup and overlay settings are now stored online and follow your Riot account to every PC.
 - **0.12.4:** Rank history in rank colors, minimap timers for dragon and Baron pit, timers for Voidgrubs and Rift Herald, dragon type symbol, new CS per minute overlay, one on/off switch per overlay.
